@@ -8,7 +8,7 @@ Cómo Jugar:
 
 Bash
 
-python tu_juego.py
+python maze.py
 
 2. Mueve tu personaje: Usa las teclas de flecha (Arriba, Abajo, Izquierda, Derecha) para mover al 🧑‍💻 programador a través del laberinto.
 
