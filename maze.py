@@ -79,18 +79,36 @@ def mover_jugador(dx, dy):
 # --- Bucle principal y entrada del teclado ---
 def on_key_event(event):
     """Función que se ejecuta cada vez que se presiona una tecla."""
-    if event.name == 'up':
+    # Convertimos el nombre de la tecla a minúsculas para que no importe si es mayúscula o minúscula
+    key_name = event.name.lower()
+    
+    if key_name == 'w':
         mover_jugador(-1, 0) # Arriba
-    elif event.name == 'down':
+    elif key_name == 's':
         mover_jugador(1, 0)  # Abajo
-    elif event.name == 'left':
+    elif key_name == 'a':
         mover_jugador(0, -1) # Izquierda
-    elif event.name == 'right':
+    elif key_name == 'd':
         mover_jugador(0, 1)  # Derecha
-    elif event.name == 'esc':
+    elif key_name == 'esc':
         print("\n¡Programa terminado!")
         keyboard.unhook_all()
         exit()
+
+# def on_key_event(event):
+#     """Función que se ejecuta cada vez que se presiona una tecla."""
+#     if event.name == 'up':
+#         mover_jugador(-1, 0) # Arriba
+#     elif event.name == 'down':
+#         mover_jugador(1, 0)  # Abajo
+#     elif event.name == 'left':
+#         mover_jugador(0, -1) # Izquierda
+#     elif event.name == 'right':
+#         mover_jugador(0, 1)  # Derecha
+#     elif event.name == 'esc':
+#         print("\n¡Programa terminado!")
+#         keyboard.unhook_all()
+#         exit()
 
 # Bucle principal del juego
 if __name__ == "__main__":

@@ -10,7 +10,7 @@ Bash
 
 python maze.py
 
-2. Mueve tu personaje: Usa las teclas de flecha (Arriba, Abajo, Izquierda, Derecha) para mover al 🧑‍💻 programador a través del laberinto.
+2. Mueve tu personaje: Usa las teclas de flecha ((w) Arriba,(s) Abajo,(a) Izquierda,(d) Derecha) para mover al 🧑‍💻 programador a través del laberinto.
 
 3. Alcanza la meta: El juego termina cuando llegas a la 🌍 meta.
 
